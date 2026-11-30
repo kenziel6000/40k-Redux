@@ -24,7 +24,12 @@
       {"name": "Kapricus Defenders", "id": "e12c-3a83-f203-e902", "hidden": false, "import": true, "targetId": "6c2e-b308-33e1-4cdb", "type": "selectionEntry"},
       {"name": "Kapricus Carrier", "id": "75f6-c391-972a-ed64", "hidden": false, "import": true, "targetId": "2cec-d89d-8ffe-ac93", "type": "selectionEntry"},
       {"name": "Hernkyn Yaegirs", "id": "50a9-05ff-a653-dcf7", "hidden": false, "import": true, "targetId": "a6d2-d4cb-a776-231f", "type": "selectionEntry"},
-      {"name": "Hernkyn Pioneers", "id": "cb26-7c61-9c72-1959", "hidden": false, "import": true, "targetId": "9086-5272-398b-bbce", "type": "selectionEntry"}
+      {"name": "Hernkyn Pioneers", "id": "cb26-7c61-9c72-1959", "hidden": false, "import": true, "targetId": "9086-5272-398b-bbce", "type": "selectionEntry"},
+      {"name": "Cthonian Berserks", "id": "0cab-273a-7d3e-2a31", "hidden": false, "import": true, "targetId": "796c-9efa-723e-d5ad", "type": "selectionEntry"},
+      {"name": "Cthonian Earthshakers", "id": "4363-6d2f-7fa8-9905", "hidden": false, "import": true, "targetId": "fef1-1f92-09d1-329e", "type": "selectionEntry"},
+      {"name": "Grimnyr", "id": "839d-4127-5847-9bb0", "hidden": false, "import": true, "targetId": "01e2-c8a9-3445-ab58", "type": "selectionEntry"},
+      {"name": "Arkanyst Evaluator", "id": "5a9c-d6fd-92fb-43b4", "hidden": false, "import": true, "targetId": "357e-2a4a-9ba0-fe2c", "type": "selectionEntry"},
+      {"name": "Brokhyr Iron Master", "id": "abed-3269-eeff-8459", "hidden": false, "import": true, "targetId": "5978-5ac8-204a-ed7f", "type": "selectionEntry"}
     ],
     "profileTypes": [
       {
@@ -40,6 +45,12 @@
         "name": "Prioritized Efficiency",
         "id": "b36b-8117-6f82-6d7f",
         "description": "At the start of the battle, your units have Hostile Acquisition (see below). Additionally, your army has Yield Points (YP).\n\nAt the end of each player’s Command phase, you gain 1YP if you control one or more objective markers within your deployment zone, and, from the second battle round onwards, you gain 1 additional YP for each of the following conditions you satisfy:\n- You control one or more objective markers not within your deployment zone.\n- You control two or more objective markers not within your deployment zone.\n- You control more objective markers than your opponent.\n\nYou also gain 1YP for each enemy unit you destroy with a unit that has Hostile Takeover.\n\nWhenever a rule allows you to spend YP, reduce the number of YP you have by that amount (your YP cannot go below 0), otherwise you cannot use that rule.\n\nAt the end of your Command phase, you can select a number of friendly units up to half your YP (rounded down). For 2YP each, those units lose Hostile Acquisition and gain Fortify Takeover. Those abilities are as follows:\n\nHostile Acquisition\n\n- Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the hit roll.\n- You can re‑roll charge rolls made for this unit, and this unit has +1 to advance rolls.\n\nFortify Takeover\n\n- Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the hit roll.\n- Each time an attack targets this unit, if the strength of that attack is greater than or equal to the toughness of this unit, that attack has -1AP.\n\n\n",
+        "hidden": false
+      },
+      {
+        "name": "Psychoactive Cloneskein",
+        "id": "fe32-6d75-3e93-b73b",
+        "description": "Friendly psyker units with this ability have a psyker level of 1 of higher, specified in that unit's abilities. Each psychic ability has a psychic level of 1 or higher, specified in that ability's name.\nIn a battle round, a friendly psyker unit can use a number of psychic abilities whose total psychic level does not exceed that psyker unit's psyker level",
         "hidden": false
       }
     ],
@@ -66,6 +77,30 @@
             "shared": true,
             "type": "max",
             "value": 6
+          },
+          {
+            "id": "e808-fdc4-aafc-3c91",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3e8b-f9ef-341e-31d3",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
           }
         ],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 100}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
@@ -1295,11 +1330,15 @@
         ],
         "categoryLinks": [
           {"name": "Character", "id": "f84d-7f85-9423-7782", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
-          {"name": "Infantry", "id": "9cf3-0d89-0d48-a421", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"}
+          {"name": "Infantry", "id": "9cf3-0d89-0d48-a421", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Leader", "id": "9456-1dda-241d-81b8", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
         ],
         "constraints": [{"id": "ff02-ea9d-ac8b-0c29", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 70}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
-        "infoLinks": [{"name": "Prioritized Efficiency", "id": "fbe5-e779-25cb-c95e", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "fbe5-e779-25cb-c95e", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Leader", "id": "096b-f79c-e117-ce98", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+        ],
         "selectionEntries": [
           {
             "name": "Kahl",
@@ -1639,7 +1678,33 @@
           {"name": "Explosives", "id": "c831-36aa-5cea-b100", "hidden": false, "primary": false, "targetId": "2630-d0bd-d058-68a2"},
           {"name": "Exo-Armour", "id": "d1cc-a342-bfca-8ae5", "hidden": false, "primary": false, "targetId": "292d-e56a-3d6f-df9d"}
         ],
-        "constraints": [{"id": "6a7e-1e91-5c2c-d197", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2}],
+        "constraints": [
+          {"id": "6a7e-1e91-5c2c-d197", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "f24f-80a2-289e-5734",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "859e-6863-13db-e7d3",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [{"name": "Prioritized Efficiency", "id": "c15f-c982-b9e2-7e7e", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
         "profiles": [
@@ -2220,7 +2285,33 @@
           {"name": "Infantry", "id": "797b-7b70-53d0-33a4", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
           {"name": "Exo-Frame", "id": "942d-fd95-9817-7e5b", "hidden": false, "primary": false, "targetId": "0e27-2dff-e4f0-08e0"}
         ],
-        "constraints": [{"id": "8c1b-4e28-d583-b456", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2}],
+        "constraints": [
+          {"id": "8c1b-4e28-d583-b456", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "f3da-60ee-619e-53dd",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "90a2-f095-e3e0-b5c1",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [{"name": "Prioritized Efficiency", "id": "210b-25ce-4aea-f2f0", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
         "profiles": [
@@ -2270,11 +2361,64 @@
                 ]
               }
             ],
+            "selectionEntries": [
+              {
+                "name": "Close Combat Weapon",
+                "id": "9a9a-8b61-cec9-7754",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "07bc-2b6b-bc7f-04a1",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "bfc3-d8bd-f94e-4132",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "f797-fd12-c44c-e6d7",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "3", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "0", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Weapons",
                 "id": "7fe8-71f8-3a39-7ed6",
                 "hidden": false,
+                "sortIndex": 1,
                 "constraints": [
                   {"id": "d262-4d89-1392-8e46", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                   {"id": "b179-956b-65b2-7951", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -2301,7 +2445,7 @@
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "8", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Conversion, Critical: +1 to Wound, Critical: +1AP", "typeId": "e1b8-4d33-0765-902e"}
@@ -2361,56 +2505,6 @@
                       }
                     ]
                   }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Close Combat Weapon",
-            "id": "a9a4-b08b-b191-0c41",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {
-                "id": "fc9f-c571-3432-e9d2",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              },
-              {
-                "id": "32f4-f756-6ed1-5935",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              }
-            ],
-            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-            "profiles": [
-              {
-                "name": "Close Combat Weapon",
-                "id": "f417-17fa-de97-fcfb",
-                "hidden": false,
-                "typeId": "55d8-2d59-9471-1f12",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                  {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
-                  {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                  {"name": "S", "$text": "3", "typeId": "080f-5a23-dd88-4b93"},
-                  {"name": "AP", "$text": "0", "typeId": "c0ee-5d4a-1b5b-ad39"},
-                  {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
-                  {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
                 ]
               }
             ]
@@ -3282,16 +3376,36 @@
             "max": 1,
             "min": 0,
             "scope": "force",
-            "conditionGroups": [{"type": "or"}]
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "cfb9-5071-640b-7de0",
+                    "childName": "Ironkin Steeljacks",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "categoryLinks": [
           {"name": "Character", "id": "89cb-0cb7-256f-9039", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
-          {"name": "Infantry", "id": "6ce5-861f-c575-d251", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"}
+          {"name": "Infantry", "id": "6ce5-861f-c575-d251", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Leader", "id": "a2ee-bb88-caeb-2b7d", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
         ],
         "constraints": [{"id": "b8bd-01a3-4af5-8e7b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 45}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
-        "infoLinks": [{"name": "Prioritized Efficiency", "id": "dec2-800d-cc94-6138", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "dec2-800d-cc94-6138", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Leader", "id": "bf96-95f5-1dbe-3f12", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+        ],
         "profiles": [
           {
             "name": "Computational Mastermind",
@@ -3562,26 +3676,14 @@
           {"name": "Character", "id": "1aa6-e0de-9ec9-9248", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
           {"name": "Infantry", "id": "d0ae-075f-4dc4-7608", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
           {"name": "Exo-Armour", "id": "50bb-8037-f00e-dfd6", "hidden": false, "primary": false, "targetId": "292d-e56a-3d6f-df9d"},
-          {"name": "Explosives", "id": "ceab-4419-a8d0-76fe", "hidden": false, "primary": false, "targetId": "2630-d0bd-d058-68a2"}
+          {"name": "Explosives", "id": "ceab-4419-a8d0-76fe", "hidden": false, "primary": false, "targetId": "2630-d0bd-d058-68a2"},
+          {"name": "Leader", "id": "19a3-a9e2-731d-78ae", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
         ],
         "constraints": [{"id": "551d-ce80-aae1-f42f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 70}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
-        "infoLinks": [{"name": "Prioritized Efficiency", "id": "289b-0657-4c68-960a", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
-        "profiles": [
-          {
-            "name": "Exemplar of the Einhyr",
-            "id": "c237-f602-72c2-0eb9",
-            "hidden": false,
-            "typeId": "c3d2-66d0-e7d4-2229",
-            "typeName": "YP Ability",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your movement phase, you can spend 1YP. If you do, add 1 to advance and charge rolls made for this unit until the end of the turn.",
-                "typeId": "b759-6431-8d6d-6400"
-              }
-            ]
-          }
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "289b-0657-4c68-960a", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Leader", "id": "91e6-428b-26ff-4449", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "selectionEntries": [
           {
@@ -3951,21 +4053,26 @@
                 ]
               },
               {
-                "name": "Elite Weapon Mastery",
+                "name": "Exemplar of the Einhyr",
                 "id": "b47c-22ea-27ff-c31c",
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 15}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
-                "modifiers": [{"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2fbb-2976-c0fa-e443", "scope": "b55d-1c86-c518-07de", "type": "increment", "value": 2}],
+                "costs": [{"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "profiles": [
                   {
-                    "name": "Elite Melee Mastery",
-                    "id": "c5e1-4d82-7543-02dd",
+                    "name": "Exemplar of the Einhyr",
+                    "id": "b060-0a0f-8999-e2df",
                     "hidden": false,
-                    "typeId": "a47b-91ac-c740-4af2",
-                    "typeName": "Abilities",
-                    "characteristics": [{"name": "Description", "$text": "Add 2 to the attacks characteristic of this model's melee weapons.", "typeId": "9853-4bfc-3869-052b"}]
+                    "typeId": "c3d2-66d0-e7d4-2229",
+                    "typeName": "YP Ability",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "At the start of your movement phase, you can spend 1YP. If you do, add 1 to advance and charge rolls made for this unit until the end of the turn.",
+                        "typeId": "b759-6431-8d6d-6400"
+                      }
+                    ]
                   }
                 ]
               }
@@ -3983,7 +4090,33 @@
           {"name": "Infantry", "id": "ada6-d15a-e309-a5e2", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
           {"name": "Battleline", "id": "11b1-c2ab-e0e9-9bde", "hidden": false, "primary": true, "targetId": "48a2-a96a-636c-ecff"}
         ],
-        "constraints": [{"id": "aa58-f70c-f3c1-4de9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
+        "constraints": [
+          {"id": "aa58-f70c-f3c1-4de9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6},
+          {
+            "id": "d4ba-9188-f107-ae49",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "09b0-ca21-dae2-9c10",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
         "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 25}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [
           {"name": "Prioritized Efficiency", "id": "4bed-ecce-7d76-a0fe", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
@@ -5847,6 +5980,7 @@
           {"name": "Fly", "id": "b048-803c-e35d-6109", "hidden": false, "primary": false, "targetId": "b3be-306e-6f3e-625b"},
           {"name": "Explosives", "id": "cf24-a5b8-8f26-bfed", "hidden": false, "primary": false, "targetId": "2630-d0bd-d058-68a2"}
         ],
+        "constraints": [{"id": "f312-890c-7a9b-14ea", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [
           {"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 10},
           {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0},
@@ -6495,6 +6629,1999 @@
                     "typeId": "a47b-91ac-c740-4af2",
                     "typeName": "Abilities",
                     "characteristics": [{"name": "Description", "$text": "This unit's ranged attacks have Ignores Cover.", "typeId": "9853-4bfc-3869-052b"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cthonian Berserks",
+        "id": "796c-9efa-723e-d5ad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Infantry", "id": "0aa6-b925-3e3d-d90e", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Elites", "id": "0d62-0b5e-ea5b-3f0d", "hidden": false, "primary": true, "targetId": "97e0-7273-8b73-ded5"}
+        ],
+        "constraints": [
+          {"id": "444c-d381-c30e-bc88", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "eae0-a32e-4b4a-012d",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "7965-8b9f-6721-fafb",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "da4c-0343-452a-4a64", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Feel No Pain X+", "id": "e25c-82e5-551d-eb65", "hidden": false, "targetId": "5bf4-3222-c49f-6294", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Cyberstimms",
+            "id": "7c02-ba6b-51d4-fafb",
+            "hidden": false,
+            "typeId": "c3d2-66d0-e7d4-2229",
+            "typeName": "YP Ability",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "During the fight phase, you can spend 1YP. If you do, when a model in this unit is destroyed, roll a D6. On a 4+, do not remove it from the battlefield. That model can fight again once the attacking unit has made its attacks, and is then removed from the battlefield.",
+                "typeId": "b759-6431-8d6d-6400"
+              }
+            ]
+          },
+          {
+            "name": "Feel No Pain 4+",
+            "id": "ef3c-445c-5de6-db76",
+            "hidden": false,
+            "typeId": "a47b-91ac-c740-4af2",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit has Feel No Pain 4+.", "typeId": "9853-4bfc-3869-052b"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "bbbf-3b9b-c501-8b4f",
+            "hidden": false,
+            "constraints": [
+              {"id": "7ad5-fbae-7c68-a6d3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "381a-a1c6-3d67-f79e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifiers": [
+              {
+                "field": "7ad5-fbae-7c68-a6d3",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "model", "childName": "model", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 3}]
+              },
+              {
+                "field": "381a-a1c6-3d67-f79e",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "model", "childName": "model", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 3}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Augmented Assault",
+                "id": "d555-69b9-0c0e-1a7f",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Augmented Assault",
+                    "id": "27ee-b68c-cd77-0bb4",
+                    "hidden": false,
+                    "typeId": "c3d2-66d0-e7d4-2229",
+                    "typeName": "YP Ability",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "If this unit has Hostile Acquisition, at the start of the charge phase, you can spend 1YP. If you do, this unit can declare a charge even if it advanced earlier this turn.",
+                        "typeId": "b759-6431-8d6d-6400"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weavewerke Buttress",
+                "id": "47a2-f49f-e15f-9d2e",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Weavewerke Buttress",
+                    "id": "00a9-6605-9ae0-8d97",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "If this unit has Fortify Takeover, in your opponent's shooting phase, when an enemy unit targets this unit, you can spend 1YP. If you do, attacks against this unit have -1 to wound until that enemy unit has shot.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Cyberstimm Infusion",
+                "id": "7b65-52cd-2859-a876",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Cyberstimm Infusion",
+                    "id": "5655-5878-8747-42a3",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "When this unit is selected to fight, you can spend 1YP. If you do, this unit can re-roll wound rolls of 1.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Berserks",
+            "id": "f710-512b-6413-6fae",
+            "hidden": false,
+            "constraints": [
+              {"id": "3a54-d0ce-f2e0-5454", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10},
+              {"id": "f555-a84d-ec90-4ea1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Berserk",
+                "id": "c76c-cdca-3116-05f0",
+                "defaultAmount": "5",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "bebf-19af-3c2c-3dd6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Berserk",
+                    "id": "0bde-162a-1891-1370",
+                    "hidden": false,
+                    "typeId": "3485-d73b-1e4a-d8ce",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
+                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
+                      {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                      {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                      {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                      {"name": "Base", "$text": "28.5mm", "typeId": "6cdc-be13-f204-7fb3"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee Weapon",
+                    "id": "20a5-2049-6bc6-a228",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "2aa2-5b1a-514b-ac75", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "e6c7-e5e1-3db4-5068", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Heavy Plasma Axe",
+                        "id": "22e8-2e21-556a-47fd",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "profiles": [
+                          {
+                            "name": "Heavy Plasma Axe",
+                            "id": "34d0-25d6-1dbc-eea0",
+                            "hidden": false,
+                            "typeId": "55d8-2d59-9471-1f12",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                              {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                              {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                              {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                              {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
+                              {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Concussion Maul",
+                        "id": "a389-4cce-0b22-ba11",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "infoLinks": [{"name": "Anti-X: Y+", "id": "74ee-3faa-5e8b-ba58", "hidden": false, "targetId": "af41-cc39-113b-ad57", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Concussion Maul",
+                            "id": "2c96-fdac-74ca-a27c",
+                            "hidden": false,
+                            "typeId": "55d8-2d59-9471-1f12",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                              {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                              {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                              {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                              {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
+                              {"name": "Keywords", "$text": "Melee, Anti-Monster/Vehicle 3+", "typeId": "3e74-90bb-646b-d2ed"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Berserk with Twin Concussion Gauntlets",
+                "id": "2242-e36b-359f-c6b3",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "6b76-ac6e-253a-b3e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "modifiers": [
+                  {
+                    "field": "6b76-ac6e-253a-b3e5",
+                    "type": "set",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "model",
+                        "childName": "model",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "0cab-273a-7d3e-2a31",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 10
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Berserk",
+                    "id": "d4b3-a776-d8aa-7fd2",
+                    "hidden": false,
+                    "typeId": "3485-d73b-1e4a-d8ce",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
+                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
+                      {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                      {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                      {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                      {"name": "Base", "$text": "28.5mm", "typeId": "6cdc-be13-f204-7fb3"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Twin Concussion Gauntlets",
+                    "id": "6055-f6da-2232-9101",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "ec9d-8600-15d5-328c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7413-4d0b-7716-7afa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "infoLinks": [{"name": "Critical: X", "id": "33f6-1bfc-1681-5b6e", "hidden": false, "targetId": "ca1f-0384-7deb-dd31", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Twin Concussion Gauntlets",
+                        "id": "ab0d-5a8e-2e3f-8134",
+                        "hidden": false,
+                        "typeId": "55d8-2d59-9471-1f12",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                          {"name": "A", "$text": "5", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                          {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "AP", "$text": "2", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                          {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
+                          {"name": "Keywords", "$text": "Melee, Critical: +1S", "typeId": "3e74-90bb-646b-d2ed"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Berserk with Mole Grenade Launcher",
+                "id": "8fb6-b2ff-562c-dd54",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [
+                  {"id": "c766-22e2-fa68-202a", "field": "selections", "includeChildSelections": false, "scope": "0cab-273a-7d3e-2a31", "shared": true, "type": "max", "value": 1}
+                ],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "modifiers": [
+                  {
+                    "field": "c766-22e2-fa68-202a",
+                    "type": "set",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "model",
+                        "childName": "model",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "0cab-273a-7d3e-2a31",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 10
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Berserk with Mole Grenade Launcher",
+                    "id": "94ad-4a74-46cd-fe38",
+                    "hidden": false,
+                    "typeId": "3485-d73b-1e4a-d8ce",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
+                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
+                      {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                      {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                      {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                      {"name": "Base", "$text": "50mm", "typeId": "6cdc-be13-f204-7fb3"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Mole Grenade Launcher",
+                    "id": "4464-1103-914e-8864",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "995f-2531-7f3b-a0bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "fe7a-c4e3-6f7b-fbd2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Mole Grenade Launcher",
+                        "id": "4cd3-bf2e-5c05-19a2",
+                        "hidden": false,
+                        "typeId": "3e46-13ca-c21d-5332",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "A", "$text": "D6+3", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "BS", "$text": "5+", "typeId": "b89d-fa39-33d6-5304"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                          {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
+                        ]
+                      },
+                      {
+                        "name": "Mole Grenade Launcher",
+                        "id": "6635-e439-9fa0-764b",
+                        "hidden": false,
+                        "typeId": "a47b-91ac-c740-4af2",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "At the start of your movement phase, select 2 visible enemy units within 24\" of this unit. Those enemy units cannot be targetted with the Fire Overwatch stratagem until the end of the turn.",
+                            "typeId": "9853-4bfc-3869-052b"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee Weapon",
+                    "id": "290c-b08a-9a50-2089",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "25b2-9a3c-a11d-812a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "5aa9-dd24-8629-eca3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Heavy Plasma Axe",
+                        "id": "fa90-9ff9-91e0-3f1b",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "profiles": [
+                          {
+                            "name": "Heavy Plasma Axe",
+                            "id": "9569-f5ce-58a3-2aa2",
+                            "hidden": false,
+                            "typeId": "55d8-2d59-9471-1f12",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                              {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                              {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                              {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                              {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
+                              {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Concussion Maul",
+                        "id": "80fa-ca23-9af0-8968",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "infoLinks": [{"name": "Anti-X: Y+", "id": "ba5f-db8c-a3a5-6bfa", "hidden": false, "targetId": "af41-cc39-113b-ad57", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Concussion Maul",
+                            "id": "b2c6-2a4c-e2c9-92e0",
+                            "hidden": false,
+                            "typeId": "55d8-2d59-9471-1f12",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                              {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                              {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                              {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                              {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
+                              {"name": "Keywords", "$text": "Melee, Anti-Monster/Vehicle 3+", "typeId": "3e74-90bb-646b-d2ed"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cthonian Earthshakers",
+        "id": "fef1-1f92-09d1-329e",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elites", "id": "6310-b0ab-894d-a9f9", "hidden": false, "primary": true, "targetId": "97e0-7273-8b73-ded5"},
+          {"name": "Infantry", "id": "53c4-80e6-edf9-ebff", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"}
+        ],
+        "constraints": [
+          {"id": "9a01-cf4c-c905-6d2b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
+          {
+            "id": "48c0-f04e-f2e8-96c5",
+            "childId": "26a7-d1c9-3a38-c6be",
+            "childName": "Leader",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c838-ac74-7262-7aa2",
+            "childId": "f260-f1b3-90a8-e783",
+            "childName": "Support",
+            "field": "associations",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 100}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "infoLinks": [{"name": "Prioritized Efficiency", "id": "0f65-2c2d-4a8c-a68d", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Ironkin Crew Quick Reload",
+            "id": "af48-19a7-b82d-a518",
+            "hidden": false,
+            "typeId": "c3d2-66d0-e7d4-2229",
+            "typeName": "YP Ability",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this unit is selected to shoot, you can spend 1YP. If you do, this unit's ranged weapons have +2 attacks until it has shot.",
+                "typeId": "b759-6431-8d6d-6400"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Cthonian Earthshaker",
+            "id": "8dc8-8fca-0d27-de94",
+            "defaultAmount": "3",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "c18b-856a-8c44-0344", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+              {"id": "c6c5-0ce5-6da6-ca3e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+            ],
+            "costs": [{"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+            "profiles": [
+              {
+                "name": "Cthonian Earthshaker",
+                "id": "3fae-d274-43c8-4958",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "7", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "40mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Plasma Pick",
+                "id": "3d4e-140b-7231-fcb2",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "c526-01e8-bbaa-b333",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "46b6-dec5-477a-afb0",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Plasma Pick",
+                    "id": "cfd3-001a-b32f-21d5",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Main Weapon",
+                "id": "ecc2-379e-30fa-917b",
+                "hidden": false,
+                "sortIndex": 1,
+                "constraints": [
+                  {"id": "6bf0-5a35-df72-1084", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7964-ea4f-91f1-1649", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Tremor Shells",
+                    "id": "040c-4cc9-8510-f8eb",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Indirect Fire", "id": "b1b1-5b2d-1684-16bd", "hidden": false, "targetId": "8894-f8fb-0aa3-0bec", "type": "rule"},
+                      {"name": "Heavy", "id": "d081-68eb-3f8b-8232", "hidden": false, "targetId": "edf7-88d5-1556-e3c3", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Tremor Shells",
+                        "id": "17f4-531c-5edc-f981",
+                        "hidden": false,
+                        "typeId": "3e46-13ca-c21d-5332",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "A", "$text": "D6+5", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                          {"name": "Keywords", "$text": "Heavy, Indirect Fire", "typeId": "e1b8-4d33-0765-902e"}
+                        ]
+                      },
+                      {
+                        "name": "Heavy Tremors",
+                        "id": "79a3-9d98-d4d3-0536",
+                        "hidden": false,
+                        "typeId": "a47b-91ac-c740-4af2",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "In your shooting phase, once this unit has shot, each unit hit by this unit's ranged attacks must make a battleshock test with a -1 to the roll.",
+                            "typeId": "9853-4bfc-3869-052b"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Breacher Ordnance",
+                    "id": "a58c-f4b2-4315-4016",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Indirect Fire", "id": "3a39-7282-fe3c-45ba", "hidden": false, "targetId": "8894-f8fb-0aa3-0bec", "type": "rule"},
+                      {"name": "Heavy", "id": "bd7d-bf26-8d33-3a8e", "hidden": false, "targetId": "edf7-88d5-1556-e3c3", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Breacher Ordnance",
+                        "id": "bbc8-3feb-81e9-5c80",
+                        "hidden": false,
+                        "typeId": "3e46-13ca-c21d-5332",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "A", "$text": "D3+3", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
+                          {"name": "S", "$text": "8", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
+                          {"name": "Keywords", "$text": "Heavy, Indirect Fire", "typeId": "e1b8-4d33-0765-902e"}
+                        ]
+                      },
+                      {
+                        "name": "Destructive Ordnance",
+                        "id": "eccb-cd04-7c60-f2f5",
+                        "hidden": false,
+                        "typeId": "c3d2-66d0-e7d4-2229",
+                        "typeName": "YP Ability",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "Once this unit has shot, select 1 enemy unit hit by this unit's attacks. It takes D3 mortal wounds, or, if you spend 1YP, it takes D3+2 mortal wounds.",
+                            "typeId": "b759-6431-8d6d-6400"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grimnyr",
+        "id": "01e2-c8a9-3445-ab58",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "fb6c-5cac-fed0-bc6d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Led by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "9180-58ea-a756-8ae4",
+                    "childName": "Hearthkyn Warriors",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {"name": "Character", "id": "1eda-43d3-f5f9-26e4", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
+          {"name": "Infantry", "id": "cdb0-543b-bf00-f79b", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Leader", "id": "bbf9-713e-ef62-5b35", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
+        ],
+        "constraints": [{"id": "c1d3-1054-8c6e-e9f4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 75}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "da2c-01ac-4e76-12e9", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Psychoactive Cloneskein", "id": "2ed5-0edd-95c7-5bc3", "hidden": false, "targetId": "fe32-6d75-3e93-b73b", "type": "rule"},
+          {"name": "Leader", "id": "6e51-3388-0be5-592a", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Unit Composition",
+            "id": "3680-8de1-633b-ef65",
+            "hidden": false,
+            "typeId": "a47b-91ac-c740-4af2",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit’s Grimnyr model is ever destroyed, all of this unit’s remaining CORV models are also destroyed. While embarking within a Transport and while embarked within a Transport, each CORV model takes up the space of 0 models. If any ability that causes this unit to split, if that ability requires the number of models in each resulting unit to be as equal as possible, CORV models are exempt from this and can be allocated freely.",
+                "typeId": "9853-4bfc-3869-052b"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Grimnyr",
+            "id": "8dab-3b60-a8fe-5d6f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "model",
+            "constraints": [
+              {"id": "966f-e650-7fbf-eaac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0360-e928-964d-9c3f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Grimnyr",
+                "id": "3733-6ab4-cbaa-dd86",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "40mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              },
+              {
+                "name": "Leader",
+                "id": "a1ec-aae3-ea4d-4b8e",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "This unit can lead the following:\n\nHearthkyn Warriors\n", "typeId": "9853-4bfc-3869-052b"}]
+              },
+              {
+                "name": "Grimnyr (Psyker Level 1)",
+                "id": "f588-c790-55f1-4b54",
+                "hidden": false,
+                "typeId": "96ca-60c5-ab8d-5e7b",
+                "typeName": "Psychic Abilities",
+                "characteristics": [{"name": "Descriptions", "$text": "This model can use psychic abilities (see Psychoactive Cloneskein).", "typeId": "0db1-1b53-cdc1-e8e4"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Ancestral Ward Stave",
+                "id": "bd23-6d53-3393-5b72",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "eb47-c4a6-843a-20d8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "16d7-7a31-86e9-058b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Ancestral Ward Stave",
+                    "id": "2acd-57e2-527f-a165",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Ancestral Wrath",
+                "id": "74b7-30f6-03d9-f6bd",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "06f3-e2c9-3247-fffc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "17d9-2556-0c76-7264", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Hazardous", "id": "3557-2066-5248-969d", "hidden": false, "targetId": "0d8b-1227-f17c-d5e0", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Ancestral Wrath",
+                    "id": "031d-9346-2c18-919c",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "D3", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  },
+                  {
+                    "name": "Ancestral Wrath - Focused",
+                    "id": "3177-98a3-9cca-f9dc",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "D3", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "Hazardous", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warlord",
+            "id": "a958-4f1d-cc30-591b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Warlord", "id": "9deb-90ca-b59c-c432", "hidden": false, "primary": false, "targetId": "947e-e67c-ae12-87a4"}],
+            "constraints": [{"id": "cd8e-84c3-6888-086d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "CORV",
+            "id": "8e6a-1b9a-31fa-dd3d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "type": "model",
+            "constraints": [
+              {"id": "0216-c695-4329-293e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+              {"id": "182f-d27c-0a0b-8bdf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+            ],
+            "profiles": [
+              {
+                "name": "CORV",
+                "id": "9cc0-e804-40e6-547e",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "25mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Close Combat Weapon",
+                "id": "26fd-a681-4804-4a33",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "946f-cec2-be1c-7c84",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "0593-215e-df1d-e93f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "c906-fcf3-8489-5185",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "3", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "0", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Autoch-pattern Bolter",
+                "id": "e007-7088-45a6-e87d",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "6398-f7a7-9a95-c75d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "24fc-8347-f86f-5692", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Autoch-pattern Bolter",
+                    "id": "f682-684a-ce52-9133",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Psychic Abilities",
+            "id": "a7a2-0eeb-e277-3bbe",
+            "hidden": false,
+            "sortIndex": 4,
+            "constraints": [
+              {"id": "2667-08f2-3881-f270", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "929c-f683-eadb-5dff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Fortify (Level 1)",
+                "id": "fdad-a02b-f273-2e59",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "3f11-7626-18e1-fac2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Fortify (Level 1)",
+                    "id": "aea8-5cde-ba95-80de",
+                    "hidden": false,
+                    "typeId": "96ca-60c5-ab8d-5e7b",
+                    "typeName": "Psychic Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Descriptions",
+                        "$text": "When this unit is targeted by an enemy unit, you can make a Psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battleshocked.\n- On a 2-6, this unit has Feel No Pain 5+.",
+                        "typeId": "0db1-1b53-cdc1-e8e4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Grimnyr's Regard (Level 1)",
+                "id": "7f46-b64e-b1b7-17fb",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "5dfb-0543-5a65-c9f3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Grimnyr's Regard (Level 1)",
+                    "id": "b8cc-97d2-17eb-40fb",
+                    "hidden": false,
+                    "typeId": "96ca-60c5-ab8d-5e7b",
+                    "typeName": "Psychic Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Descriptions",
+                        "$text": "At the end of your movement phase, if this unit is not battleshocked, select one friendly battleshocked unit within 12\" of this model. Those units are no longer battleshocked.",
+                        "typeId": "0db1-1b53-cdc1-e8e4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Crushing Contempt (Level 1)",
+                "id": "638e-207a-0bef-3b44",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bfb8-8962-507b-c2fe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Crushing Contempt (Level 1)",
+                    "id": "53ff-4de9-e9fe-cd41",
+                    "hidden": false,
+                    "typeId": "96ca-60c5-ab8d-5e7b",
+                    "typeName": "Psychic Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Descriptions",
+                        "$text": "In your Shooting phase, if this unit is not battle-shocked, you can make a Psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- On a 2-5, select an enemy unit within 8\" inches. That unit takes D3+1 mortal wounds. \n- On a 6, select an enemy unit within 12\" inches. That unit takes D3+3 mortal wounds. ",
+                        "typeId": "0db1-1b53-cdc1-e8e4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Null Vortex (Level 1)",
+                "id": "7042-b70d-9775-2e75",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "6e5b-71c2-e76c-b15c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Null Vortex (Level 1)",
+                    "id": "a801-fc55-def7-05c7",
+                    "hidden": false,
+                    "typeId": "96ca-60c5-ab8d-5e7b",
+                    "typeName": "Psychic Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Descriptions",
+                        "$text": "In your Shooting phase, if this unit is not battle-shocked, you can make a Psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- On a 2-6, select an enemy unit within 18\" inches. Attacks against that unit have Ignores Cover until the end of the phase. ",
+                        "typeId": "0db1-1b53-cdc1-e8e4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Interface Echo (Level 1)",
+                "id": "3e10-abe0-98a9-c62a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "2eef-6dcb-ff35-22ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "profiles": [
+                  {
+                    "name": "Interface Echo (Level 1)",
+                    "id": "728b-4367-7986-8aa3",
+                    "hidden": false,
+                    "typeId": "96ca-60c5-ab8d-5e7b",
+                    "typeName": "Psychic Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Descriptions",
+                        "$text": "In your opponent's charge phase, if this unit is not battle-shocked and is selected as a target of an enemy charge, you can make a Psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- On a 2-6, that unit has a -2 to its charge distance, and must reselect its target(s).\n",
+                        "typeId": "0db1-1b53-cdc1-e8e4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arkanyst Evaluator",
+        "id": "357e-2a4a-9ba0-fe2c",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Character", "id": "7d21-7b51-8566-bd59", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
+          {"name": "Infantry", "id": "005c-8d02-71c7-5766", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Explosives", "id": "f1f5-6003-90fe-cf30", "hidden": false, "primary": false, "targetId": "2630-d0bd-d058-68a2"}
+        ],
+        "constraints": [{"id": "c7e2-3dcb-63a9-2348", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 75}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "infoLinks": [{"name": "Prioritized Efficiency", "id": "f28c-1f93-ea59-e66b", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Resource Transmutation",
+            "id": "9cf8-58b5-fb93-9eea",
+            "hidden": false,
+            "typeId": "c3d2-66d0-e7d4-2229",
+            "typeName": "YP Ability",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Shooting phase, when this unit is selected to shoot, you can spend 1YP. If you do, until the end of the phase, ranged weapons equipped by this model have Critical: Extra Hit and, after this model has shot this phase, if one or more enemy units were destroyed by those attacks, you can 1YP.",
+                "typeId": "b759-6431-8d6d-6400"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Arkanyst Evaluator",
+            "id": "425c-6553-c34f-2361",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "e9ee-1e79-e86d-5d8f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "ad0b-598b-4b97-e06f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Arkanyst Evaluator",
+                "id": "f472-19ce-ec17-a578",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "40mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Transmatter Inverter",
+                "id": "02f6-816c-264b-4929",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e0b5-2bef-64ac-0a7a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "dc49-14aa-75f7-b032", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Hazardous", "id": "e277-c522-8e96-cfd5", "hidden": false, "targetId": "0d8b-1227-f17c-d5e0", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Transmatter Inverter - Half Charge",
+                    "id": "17fb-968b-caa9-f39d",
+                    "hidden": false,
+                    "noindex": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  },
+                  {
+                    "name": "Transmatter Inverter - Full Charge",
+                    "id": "4c7e-af77-a76b-c2b1",
+                    "hidden": false,
+                    "noindex": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "15\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "Hazardous", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  },
+                  {
+                    "name": "Transmatter Inverter - Overcharge",
+                    "id": "c738-5949-d2a8-f787",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "Hazardous", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  },
+                  {
+                    "name": "Transmatter Inverter",
+                    "id": "9871-e553-8537-d459",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "When this weapon fires its Overcharge profile, failed hazard rolls happen on unsuccessful hit rolls of 1 or 2.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Close Combat Weapon",
+                "id": "223b-ee9d-24c7-2884",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "2133-6b41-1384-3357",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "4994-04c9-1339-2c78",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "6f22-2e70-6b1a-c2bd",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "3", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "0", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warlord",
+            "id": "2ea8-ce0d-2655-943f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Warlord", "id": "3a3c-b517-9ece-647f", "hidden": false, "primary": false, "targetId": "947e-e67c-ae12-87a4"}],
+            "constraints": [{"id": "1744-e563-ceb0-1772", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "d685-39bc-f56f-1b27",
+            "hidden": false,
+            "constraints": [
+              {"id": "9e67-4902-cd7a-f800", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "59a3-2730-03eb-ce31", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Science Guild Support",
+                "id": "cd4f-93b5-d390-39d6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "infoLinks": [{"name": "Lone Operative X\"", "id": "3a79-09f5-e506-0cdd", "hidden": false, "targetId": "ab6e-299f-d421-e2d6", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Science Guild Support",
+                    "id": "c521-e2a3-a831-aeba",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this model is within 3\" of one or more other friendly infantry units (excluding units with the Lone Operative ability), this model has Lone Operative 12\".",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Efficient Transmutation",
+                "id": "4e16-766f-3d77-b587",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 10}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Efficient Transmutation",
+                    "id": "3ff5-1f79-a41d-53bc",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "When you receive YP due to this unit's Resource Transmutation ability, you can gain 2YP instead of 1YP.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Precise Aim",
+                "id": "bb21-0f03-b8dc-3ea8",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "infoLinks": [{"name": "Precision", "id": "321f-b5e0-b920-2cc5", "hidden": false, "targetId": "ac98-561d-b4b9-e845", "type": "rule"}],
+                "modifiers": [
+                  {
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "field": "e1b8-4d33-0765-902e",
+                    "join": ", ",
+                    "scope": "5a9c-d6fd-92fb-43b4",
+                    "skipIfPresent": "Precision",
+                    "type": "append",
+                    "value": "Precision"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Precise Aim",
+                    "id": "f1a7-b3da-0268-9a31",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [{"name": "Description", "$text": "This unit's ranged attacks have precision.", "typeId": "9853-4bfc-3869-052b"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brokhyr Iron Master",
+        "id": "5978-5ac8-204a-ed7f",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f736-e9f8-32e6-c119",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Led by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {"childId": "a590-b1cd-d5b2-5ea8", "childName": "Brokhyr Thunderkyn", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "9180-58ea-a756-8ae4", "childName": "Hearthkyn Warriors", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {"name": "Character", "id": "b9ef-b1ae-599e-50c2", "hidden": false, "primary": true, "targetId": "351f-2cd0-e63e-a1e4"},
+          {"name": "Infantry", "id": "eb8f-fb80-70ee-1b50", "hidden": false, "primary": false, "targetId": "35fa-30e7-f803-c8a7"},
+          {"name": "Leader", "id": "e388-1be4-709a-7e0f", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
+        ],
+        "constraints": [{"id": "6f8e-0d02-dcb5-d463", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 80}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "infoLinks": [
+          {"name": "Prioritized Efficiency", "id": "4fa3-a73c-c97d-90a5", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
+          {"name": "Leader", "id": "3581-6830-f922-2b61", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Unit Composition",
+            "id": "b3ab-c456-36d8-52a4",
+            "hidden": false,
+            "typeId": "a47b-91ac-c740-4af2",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit’s Brokhyr Iron Master model is ever destroyed, all of this unit’s remaining E-COG and Ironkin Assistant models are also destroyed. While embarking within a Transport and while embarked within a Transport, each E-COG and Ironkin Assistant model takes up the space of 0 models.",
+                "typeId": "9853-4bfc-3869-052b"
+              }
+            ]
+          },
+          {
+            "name": "Forgewrought Expertise",
+            "id": "06c0-347f-5c05-c9a6",
+            "hidden": false,
+            "typeId": "a47b-91ac-c740-4af2",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the end of your Movement phase, this model can repair one friendly vehicle, exo-frame or ironkin steeljack unit within 3\" of it. That unit heals up to D3 lost wounds. Each unit can only be repaired once per turn.",
+                "typeId": "9853-4bfc-3869-052b"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Brokhyr Iron Master",
+            "id": "12a3-2a96-d831-601c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "model",
+            "constraints": [
+              {"id": "716e-b551-0522-d1e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "8295-40fc-e2b1-babf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Brokhyr Iron Master",
+                "id": "29e7-b372-9849-a293",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "5", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "32mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              },
+              {
+                "name": "Leader",
+                "id": "3555-839e-6893-cf7b",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "This unit can lead the following:\n\nBrokhyr Thunderkyn, Hearthkyn Warriors", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Graviton Hammer",
+                "id": "09a9-ede0-a528-7bf4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "9c51-5039-606d-1d04", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "298d-ce71-9469-e617", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Anti-X: Y+", "id": "9dcb-b2fc-4d4d-5902", "hidden": false, "targetId": "af41-cc39-113b-ad57", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Graviton Hammer",
+                    "id": "bae4-2c64-da9f-d213",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee, Anti-Monster/Vehicle 3+", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Graviton Rifle",
+                "id": "05bf-7023-a56f-b237",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4416-ec3e-0140-5989", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4b47-7909-1111-b4e4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Anti-X: Y+", "id": "a572-4fb2-31ad-053b", "hidden": false, "targetId": "af41-cc39-113b-ad57", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Graviton Rifle",
+                    "id": "7b18-9fdd-25a3-9af8",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "Anti-Monster/Vehicle 3+", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warlord",
+            "id": "aeda-94b6-32ea-da97",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Warlord", "id": "a738-5780-47ef-7c28", "hidden": false, "primary": false, "targetId": "947e-e67c-ae12-87a4"}],
+            "constraints": [{"id": "1e51-e91a-8dd7-9604", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "E-COG",
+            "id": "c266-2959-2a87-6353",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "type": "model",
+            "constraints": [
+              {"id": "95e1-5d20-2254-378f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 3},
+              {"id": "bcd6-1cc8-b381-280a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 3}
+            ],
+            "profiles": [
+              {
+                "name": "E-COG",
+                "id": "6559-0ba5-836c-3fe8",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "25mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Close Combat Weapon",
+                "id": "ab5b-63a6-24b7-bf3c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "a19a-c962-7d74-2137",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "86ba-360d-523f-7876",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Close Combat Weapon",
+                    "id": "1b89-e079-9ec8-632e",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "3", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "0", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Autoch-pattern Bolter",
+                "id": "a48d-4920-583d-cccf",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "00ca-45f9-48fe-d240", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "79cf-3e51-6886-fd2e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Autoch-pattern Bolter",
+                    "id": "94c8-1762-d693-9352",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ironkin Assistant",
+            "id": "6b08-00b3-2cdb-1976",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "type": "model",
+            "constraints": [
+              {"id": "b8c9-5ee7-94a3-4158", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "b427-4fe5-1f87-8f48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Ironkin Assistant",
+                "id": "fdc0-ab44-a80d-1226",
+                "hidden": false,
+                "typeId": "3485-d73b-1e4a-d8ce",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
+                  {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
+                  {"name": "Base", "$text": "28.5mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Autoch-pattern Bolt Pistol",
+                "id": "30c7-d439-d362-f8fa",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "1bed-0eea-7832-6f11",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "deff-5dc7-2c49-57ae",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Autoch-pattern Bolt Pistol",
+                    "id": "e7a8-9b34-98b3-746e",
+                    "hidden": false,
+                    "typeId": "3e46-13ca-c21d-5332",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
+                      {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
+                      {"name": "S", "$text": "3", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
+                      {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Plasma Cutter",
+                "id": "2caa-bbe7-65d2-cd62",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "3e5e-30f0-798d-3eb8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "cdaf-64ad-f217-da3a",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Plasma Cutter",
+                    "id": "4661-49c2-9b51-2e04",
+                    "hidden": false,
+                    "typeId": "55d8-2d59-9471-1f12",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                      {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
+                      {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                      {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                      {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                      {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "7aa2-7596-427a-a443",
+            "hidden": false,
+            "sortIndex": 5,
+            "constraints": [
+              {"id": "dc58-fc81-1565-46ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9770-96d6-d355-9635", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Brokhyr Guild Support",
+                "id": "a545-d2e2-02a6-359b",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "infoLinks": [{"name": "Lone Operative X\"", "id": "5909-6b37-63ef-9e1f", "hidden": false, "targetId": "ab6e-299f-d421-e2d6", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Brokhyr Guild Support",
+                    "id": "c111-fa0d-fa01-084c",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this unit is within 3\" of one or more friendly vehicle or ironkin steeljack units, if this unit is not an attached unit, it has Lone Operative 12\"",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Multi-Spectral Visor",
+                "id": "4fa7-79c3-889d-8123",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 15}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Multi-Spectral Visor",
+                    "id": "fac4-e2d2-91a2-fc94",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [{"name": "Description", "$text": "Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1.", "typeId": "9853-4bfc-3869-052b"}]
+                  }
+                ]
+              },
+              {
+                "name": "Assistant Aid",
+                "id": "8784-92c2-34f2-6280",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 10}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "profiles": [
+                  {
+                    "name": "Assistant Aid",
+                    "id": "5016-f7c8-d72d-3750",
+                    "hidden": false,
+                    "typeId": "a47b-91ac-c740-4af2",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this unit contains an Ironkin Assistant model, the healing of Forgewrought Expertise is 4 wounds.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
                   }
                 ]
               }

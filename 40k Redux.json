@@ -316,6 +316,12 @@
         "id": "386f-c756-4744-eb77",
         "description": "Each time an attack made with this weapon targets an enemy unit that is not within half range, an unmodified Hit roll of 4+ scores a Critical Hit.",
         "hidden": false
+      },
+      {
+        "name": "Indirect Fire",
+        "id": "8894-f8fb-0aa3-0bec",
+        "description": "Units containing one or more models with an [INDIRECT FIRE] weapon can shoot using indirect shooting (10.07).",
+        "hidden": false
       }
     ]
   }

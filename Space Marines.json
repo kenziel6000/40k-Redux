@@ -14725,12 +14725,12 @@
                     "infoLinks": [{"name": "Feel No Pain X+", "id": "bfac-0d08-5b30-b301", "hidden": false, "targetId": "5bf4-3222-c49f-6294", "type": "rule"}],
                     "profiles": [
                       {
-                        "name": "Psychic Hood",
+                        "name": "Psychic Hood ",
                         "id": "0196-39c0-249c-a72d",
                         "hidden": false,
                         "typeId": "a47b-91ac-c740-4af2",
                         "typeName": "Abilities",
-                        "characteristics": [{"name": "Description", "$text": "This unit has Feel No Pain 4+ against psychic attacks.", "typeId": "9853-4bfc-3869-052b"}]
+                        "characteristics": [{"name": "Description", "$text": "This unit has Feel No Pain 4+ against mortal wounds and psychic attacks.", "typeId": "9853-4bfc-3869-052b"}]
                       }
                     ]
                   }
