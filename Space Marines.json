@@ -358,7 +358,7 @@
                 "sortIndex": 4,
                 "type": "model",
                 "constraints": [{"id": "9944-2cbc-97c0-8ae8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 45}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 40}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "infoLinks": [{"name": "Critical: X", "id": "7a84-1a2d-8746-1805", "hidden": false, "targetId": "ca1f-0384-7deb-dd31", "type": "rule"}],
                 "modifiers": [
                   {
@@ -548,7 +548,7 @@
                 "import": true,
                 "sortIndex": 3,
                 "type": "model",
-                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 40}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 35}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "profiles": [
                   {
                     "name": "Terminator",
@@ -607,7 +607,7 @@
                 "import": true,
                 "sortIndex": 2,
                 "type": "model",
-                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 40}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+                "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 35}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "infoLinks": [{"name": "Critical: X", "id": "54d8-3e41-8731-f22a", "hidden": false, "targetId": "ca1f-0384-7deb-dd31", "type": "rule"}],
                 "profiles": [
                   {
@@ -831,7 +831,7 @@
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                           {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
-                          {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                           {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee, Critical: +1AP", "typeId": "3e74-90bb-646b-d2ed"}
@@ -1282,7 +1282,7 @@
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                           {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
-                          {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                           {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee, Critical: Extra Hit", "typeId": "3e74-90bb-646b-d2ed"}
@@ -1309,6 +1309,7 @@
                     "import": true,
                     "sortIndex": 1,
                     "type": "model",
+                    "constraints": [{"id": "b545-b31e-eeb0-2dd1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                     "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 22}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                     "infoLinks": [
                       {"name": "Melta X", "id": "5c7f-d082-095d-3041", "hidden": false, "targetId": "7b9b-01a0-8243-f217", "type": "rule"},
@@ -1369,7 +1370,7 @@
                             "typeName": "Ranged Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
-                              {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
+                              {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
                               {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
@@ -1385,9 +1386,9 @@
                             "typeName": "Ranged Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                              {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
+                              {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Critical: +1 AP", "typeId": "e1b8-4d33-0765-902e"}
@@ -1695,7 +1696,7 @@
         "id": "e1d9-cd47-ec23-6e60",
         "hidden": false,
         "import": true,
-        "sortIndex": 2,
+        "sortIndex": 3,
         "type": "upgrade",
         "categoryLinks": [{"name": "Configuration", "id": "970f-e5be-7569-c710", "hidden": false, "primary": true, "targetId": "d039-d79f-f083-6e3b"}],
         "constraints": [
@@ -2125,7 +2126,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Use in your shooting phase. Select up to two friendly Tactical Squads. Then, select an enemy unit. Until they have shot, attacks by your selected units have:\n- Critical: +1AP.\nor\n- Critical: Re-roll 1s to wound.",
+                        "$text": "Use in your shooting phase. Select up to two friendly Tactical Squads. Then, select an enemy unit. Until they have shot, attacks by your selected friendly units against the selected enemy unit have:\n- Critical: +1AP.\nor\n- Critical: Re-roll 1s to wound.",
                         "typeId": "da45-7d87-3fe9-e650"
                       }
                     ]
@@ -2440,7 +2441,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Use in your opponent's shooting phase, when an enemy unit has finished shooting and hit a friendly unit with any of those attacks. Your unit can shoot back using snap shooting, but can hit on both unmodified 5s and 6s.",
+                        "$text": "Use in your opponent's shooting phase, when an enemy unit has finished shooting and hit a friendly unit with any of those attacks. Your unit can shoot back using snap shooting, but can hit on both unmodified rolls of 5+, and can critical hit.",
                         "typeId": "da45-7d87-3fe9-e650"
                       }
                     ]
@@ -2718,7 +2719,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Use in your shooting phase. Select up to two friendly Terminator Squad. Then, select an enemy unit. Until they have shot, attacks by your selected units have:\n- Critical: Extra Hit\nor\n- Critical: +1S.",
+                        "$text": "Use in your shooting phase. Select up to two friendly Terminator Squad. Then, select an enemy unit. Until they have shot, attacks by your selected friendly units against the selected enemy unit have:\n- Critical: Extra Hit\nor\n- Critical: +1S.",
                         "typeId": "da45-7d87-3fe9-e650"
                       }
                     ]
@@ -3025,7 +3026,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Use in your shooting phase. Select up to two friendly Land Speeders or Storm Speeders (including one of each). Then, select an enemy unit. Until they have shot, attacks by your selected units have:\n- Critical: Extra Hit\nor\n- Critical: +1AP.",
+                        "$text": "Use in your shooting phase. Select up to two friendly Land Speeders or Storm Speeders (including one of each). Then, select an enemy unit. Until they have shot, attacks by your selected friendly units against the selected enemy unit have:\n- Critical: Extra Hit\nor\n- Critical: +1AP.",
                         "typeId": "da45-7d87-3fe9-e650"
                       }
                     ]
@@ -4806,6 +4807,7 @@
                 "import": true,
                 "sortIndex": 1,
                 "type": "model",
+                "constraints": [{"id": "8b1e-455d-db34-563c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 22}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "profiles": [
                   {
@@ -4999,6 +5001,7 @@
                 "import": true,
                 "sortIndex": 4,
                 "type": "model",
+                "constraints": [{"id": "388b-3f61-26c9-60d2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 30}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
                 "profiles": [
                   {
@@ -6176,7 +6179,7 @@
                       {"name": "A", "$text": "1", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                       {"name": "S", "$text": "10", "typeId": "9673-0ac1-cc35-954e"},
-                      {"name": "AP", "$text": "3", "typeId": "a195-f4fc-a505-801d"},
+                      {"name": "AP", "$text": "2", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "D6+1", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "\n", "typeId": "e1b8-4d33-0765-902e"}
                     ]
@@ -6244,7 +6247,7 @@
                           {"name": "A", "$text": "12", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
-                          {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
                         ]
@@ -6597,7 +6600,7 @@
                           {"name": "A", "$text": "12", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
-                          {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
                         ]
@@ -9767,7 +9770,7 @@
                               {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                               {"name": "S", "$text": "10", "typeId": "9673-0ac1-cc35-954e"},
-                              {"name": "AP", "$text": "3", "typeId": "a195-f4fc-a505-801d"},
+                              {"name": "AP", "$text": "2", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "D6+1", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Heavy", "typeId": "e1b8-4d33-0765-902e"}
                             ]
@@ -14745,7 +14748,7 @@
         "id": "1d08-3a65-255c-04c4",
         "hidden": false,
         "import": true,
-        "sortIndex": 1,
+        "sortIndex": 2,
         "type": "upgrade",
         "categoryLinks": [{"name": "Configuration", "id": "89d1-f7ca-1e99-4d87", "hidden": false, "primary": true, "targetId": "d039-d79f-f083-6e3b"}],
         "constraints": [

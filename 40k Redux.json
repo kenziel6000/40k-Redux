@@ -30,10 +30,29 @@
         "id": "947e-e67c-ae12-87a4",
         "hidden": false,
         "constraints": [
-          {"id": "316e-5ed8-807b-f9a5-min", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+          {"id": "316e-5ed8-807b-f9a5-min", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0},
           {"id": "316e-5ed8-807b-f9a5-max", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
         ],
-        "infoLinks": [{"name": "Warlord", "id": "b083-e6b4-8015-0c27", "hidden": false, "targetId": "c7cd-a65d-5ebc-95da", "type": "rule"}]
+        "infoLinks": [{"name": "Warlord", "id": "b083-e6b4-8015-0c27", "hidden": false, "targetId": "c7cd-a65d-5ebc-95da", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "316e-5ed8-807b-f9a5-min",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "f71f-ec54-1288-953e",
+                "childName": "Warlord required in list?",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
       },
       {"name": "Frame", "id": "5411-4f0c-2c5a-5138", "hidden": false},
       {"name": "Dedicated Transport", "id": "0056-d944-82bb-a91f", "hidden": false},
@@ -46,6 +65,7 @@
       {"name": "Points", "id": "acdc-8926-b4b9-633c", "defaultCostLimit": 2000, "hidden": false},
       {"name": "Detachment Points (DP)", "id": "e3b7-e73c-d6b7-b429", "defaultCostLimit": 3, "hidden": false}
     ],
+    "entryLinks": [{"name": "Warlord Required?", "id": "088b-10ca-2eb1-1fa8", "hidden": false, "import": true, "targetId": "8ccc-9eab-eea0-6bbb", "type": "selectionEntry"}],
     "forceEntries": [
       {
         "name": "Army Roster",
@@ -322,6 +342,32 @@
         "id": "8894-f8fb-0aa3-0bec",
         "description": "Units containing one or more models with an [INDIRECT FIRE] weapon can shoot using indirect shooting (10.07).",
         "hidden": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Warlord Required?",
+        "id": "8ccc-9eab-eea0-6bbb",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Configuration", "id": "ebe9-4e98-3742-f008", "hidden": false, "primary": true, "targetId": "d039-d79f-f083-6e3b"}],
+        "constraints": [
+          {"id": "51ce-e829-efbc-cf34", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "3a14-b4bc-9236-3400", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Warlord required in list?",
+            "id": "f71f-ec54-1288-953e",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "639d-9a2f-9647-e194", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
       }
     ]
   }

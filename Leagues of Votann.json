@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "name": "Leagues of Votann (WIP)",
+    "name": "Leagues of Votann",
     "id": "408a-6613-5eb5-900d",
     "battleScribeVersion": "2.03",
     "gameSystemId": "sys-aeaf-f07a-9d60-52ee",
@@ -9,7 +9,28 @@
     "library": false,
     "revision": 1,
     "type": "catalogue",
-    "categoryEntries": [{"name": "Exo-Armour", "id": "292d-e56a-3d6f-df9d", "hidden": false}, {"name": "Exo-Frame", "id": "0e27-2dff-e4f0-08e0", "hidden": false}],
+    "categoryEntries": [
+      {"name": "Exo-Armour", "id": "292d-e56a-3d6f-df9d", "hidden": false},
+      {"name": "Exo-Frame", "id": "0e27-2dff-e4f0-08e0", "hidden": false},
+      {
+        "name": "Hernkyn",
+        "id": "cb70-373f-5a98-b021",
+        "hidden": false,
+        "constraints": [{"id": "3154-bd69-d521-0771", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+      },
+      {
+        "name": "Einhyr",
+        "id": "e2b6-401e-fc63-853b",
+        "hidden": false,
+        "constraints": [{"id": "bbdc-0feb-78a7-fd03", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+      },
+      {
+        "name": "Hearthkyn",
+        "id": "52ff-06ba-5272-6de8",
+        "hidden": false,
+        "constraints": [{"id": "6aac-6633-c230-93d7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+      }
+    ],
     "entryLinks": [
       {"name": "Hearthkyn Warriors", "id": "9180-58ea-a756-8ae4", "hidden": false, "import": true, "targetId": "3654-bb3b-1901-3053", "type": "selectionEntry"},
       {"name": "Detachments", "id": "71c0-acbc-3c8a-3dd8", "hidden": false, "import": true, "targetId": "11ab-ad6e-7799-40bd", "type": "selectionEntry"},
@@ -103,7 +124,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 100}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 90}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [
           {"name": "Feel No Pain X+", "id": "6683-49c0-e64a-d3ef", "hidden": false, "targetId": "5bf4-3222-c49f-6294", "type": "rule"},
           {"name": "Prioritized Efficiency", "id": "439d-b3c6-b855-815f", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}
@@ -166,12 +187,31 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
-                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "28.5mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "726a-b163-93b6-bfd4",
+                    "type": "set",
+                    "value": "4+",
+                    "conditions": [
+                      {
+                        "childId": "e16c-81ac-07b8-bb4a",
+                        "childName": "Hearthkyn Militia",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -197,7 +237,7 @@
                       {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                       {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                       {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                      {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
                       {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                       {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                       {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -342,12 +382,31 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
-                  {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "28.5mm", "typeId": "6cdc-be13-f204-7fb3"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "726a-b163-93b6-bfd4",
+                    "type": "set",
+                    "value": "4+",
+                    "conditions": [
+                      {
+                        "childId": "e16c-81ac-07b8-bb4a",
+                        "childName": "Hearthkyn Militia",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -575,19 +634,7 @@
                 "import": true,
                 "sortIndex": 3,
                 "type": "model",
-                "constraints": [
-                  {
-                    "id": "33e5-c1b3-9311-4fe3",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 2
-                  }
-                ],
+                "constraints": [{"id": "53d0-c5ba-f09b-7cc6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}],
                 "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                 "selectionEntries": [
                   {
@@ -680,9 +727,9 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                          {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                          {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                           {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -735,7 +782,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "2D3+2", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "5+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Heavy, Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -827,7 +874,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "D6", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -1261,7 +1308,7 @@
         "id": "11ab-ad6e-7799-40bd",
         "hidden": false,
         "import": true,
-        "sortIndex": 1,
+        "sortIndex": 2,
         "type": "upgrade",
         "categoryLinks": [{"name": "Configuration", "id": "304d-8d10-fc36-5d8b", "hidden": false, "primary": true, "targetId": "d039-d79f-f083-6e3b"}],
         "constraints": [
@@ -1270,14 +1317,859 @@
         ],
         "selectionEntries": [
           {
-            "name": "Placeholder",
+            "name": "Needgard Oathband",
             "id": "4c3c-15e6-da79-a661",
             "exportable": false,
             "hidden": false,
             "import": true,
             "type": "upgrade",
             "constraints": [{"id": "1130-efd5-243b-8372", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}]
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 3}],
+            "profiles": [
+              {
+                "name": "Martial Leverage",
+                "id": "153b-619c-8607-1452",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Friendly units with both Hostile Acquisition and Fortify Takeover earn you 1YP on destroying an enemy unit, instead of just those with Hostile Acquisition.",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "2f33-7ae8-8d4f-fdae",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "0b82-563d-d403-bce5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "db08-8249-e867-1c27", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Void Hardened (1CP)",
+                    "id": "78e1-c16d-188f-e9ab",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when an enemy unit targets a friendly unit. Attacks against that unit have -1 AP until the attacking unit has shot.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reactive Reprisal (1CP)",
+                    "id": "430c-e849-e5c9-31fb",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your opponent's shooting phase. Select a friendly unit that has Fortify Takeover and was selected as a target of an enemy attack this phase. Your unit can shoot back using snap shooting, but can hit on unmodified rolls of 5+, and can critical hit.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Planned Destruction (2CP)",
+                    "id": "16af-1d51-d6c8-7d5f",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your command phase. Select a visible enemy unit within 18\" of a friendly unit. Attacks against that enemy unit have +1BS until the end of the turn.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "HunTR's Mark (1CP)",
+                    "id": "f8ab-b58a-eb83-3261",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting or fight phase. Select one friendly unit. That unit's attacks can re-roll hit rolls and wound rolls of 1.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Efficient Pathing (1CP)",
+                    "id": "0ccd-f6f9-8e2b-8d1f",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your movement phase. Select one friendly unit. That unit has +1 to its movement characteristic until the end of the phase, or +2 if you spend 1YP.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ancestral Sentence (1CP)",
+                    "id": "b697-fd51-cee5-511d",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. You can spend up to 2YP. For each YP spent, you can select a friendly unit. Each selected unit has Critical: Extra Hit until the end of the phase.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Hearthguard Covenant",
+            "id": "7afe-d449-f858-825c",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Einhyr", "id": "7d0b-3331-288c-ce64", "hidden": false, "primary": false, "targetId": "e2b6-401e-fc63-853b"}],
+            "constraints": [{"id": "a6de-aceb-893c-d7ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Avatars of the Ancestors",
+                "id": "0468-cb78-5cd6-0dc4",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "You can take up to 4 Einhyr Hearthguard units, instead of 2.", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "9d74-d6d0-6c6e-3ae2",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "afd4-15c5-cf29-cf2a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a587-144c-db4b-66eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Unyielding Exo-Armour (1CP)",
+                    "id": "1c07-4ae6-d8ad-4344",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when an enemy unit targets a friendly Einhyr Hearthguard unit. Attacks against that unit have -1 AP until the attacking unit has shot.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Materialisation Matrices (1CP)",
+                    "id": "5bdf-2288-0fc8-ec84",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your movement phase. Select one friendly Einhyr Hearthguard unit with a Teleport Crest in reserves. That unit may make an ingress move using its Deep Strike ability, and can end that move wholly outside of 6\" of enemy units, instead of 8\". It cannot declare a charge until the end of the turn.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Toil-Hardened Kinhost",
+            "id": "e16c-81ac-07b8-bb4a",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Hearthkyn", "id": "b4b2-9e59-20b6-26e3", "hidden": false, "primary": false, "targetId": "52ff-06ba-5272-6de8"}],
+            "constraints": [{"id": "766d-68aa-97f6-d218", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Toughened Void Armour",
+                "id": "8de5-9a01-d784-a4b5",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "Friendly Hearthkyn Warrior units have a 4+ save.", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "9e32-b385-621a-85e3",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "546f-7cd6-faf4-b9fe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "60e8-66c0-6b7a-69af", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Earn Victory! (1CP)",
+                    "id": "4567-adec-34e1-6cda",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in the charge phase, after a friendly Hearthkyn Warriors unit ends a charge move. Until the end of the turn, that unit has +1OC.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Medipack Reinforcement (1CP)",
+                    "id": "7f10-4c50-a075-bea1",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your command phase. Select one friendly Hearthkyn Warriors unit, or two if you spend 1YP. Those units heal D3 wounds.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Farseekers",
+            "id": "757a-900c-b4af-e97e",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Hernkyn", "id": "5d86-2cd7-74fc-b225", "hidden": false, "primary": false, "targetId": "cb70-373f-5a98-b021"}],
+            "constraints": [{"id": "4fa5-8c06-4b38-f723", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Economy of Motion",
+                "id": "0e11-73ef-462f-5bdd",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When an enemy unit ends a move within 8\" of a friendly Hernkyn unit (Hernkyn Yaegirs, Hernkyn Pioneers, Kapricus Defenders, Kapricus Carrier), that unit can make a normal move of D3+2\".",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "19c1-5fea-66e1-d02d",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "c3f9-1b1a-ba92-0146", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3375-20d6-c5d5-0d10", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "No Shot Wasted (1CP)",
+                    "id": "9270-4ca0-c521-7d9a",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. Select a friendly Hernkyn unit. Until the end of the phase, that unit's attacks have Critical: +1 to Wound.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Scornful Analysis (1CP)",
+                    "id": "b3cb-d5cd-25c0-fa14",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. Select one visible enemy unit within 18\" of a friendly Hernkyn unit, or two if you spend 1YP. Attacks against those enemy units have Ignores Cover.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Persecution Prospect",
+            "id": "869e-4f79-5d7a-4678",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Hernkyn", "id": "06dc-47bd-266d-d138", "hidden": false, "primary": false, "targetId": "cb70-373f-5a98-b021"}],
+            "constraints": [{"id": "fb0b-1ba3-ac0a-d3c3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Assailed From Every Angle",
+                "id": "6aba-57a6-62ca-c354",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your Shooting phase, when a Hernkyn unit (Hernkyn Yaegirs, Hernkyn Pioneers, Kapricus Defenders, Kapricus Carrier) has shot, select one enemy unit hit by its attacks. Until the start of your next Shooting phase, that enemy unit is Pinned, and has -2 to charge rolls.",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "82b3-2372-3568-a344",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "84a2-de4b-2f57-576e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b48f-d4dc-42dd-b0b2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Frontier Momentum (1CP)",
+                    "id": "1129-199c-838f-fd22",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your movement phase, when a friendly Hernkyn unit is selected to advance. Do not roll to determine the extra distance. That unit automatically advances 3\".",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Exposed Flaws (1CP)",
+                    "id": "d096-1bac-d051-9fec",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting or fight phase. Select one Pinned enemy unit within 18\" of a Hernkyn unit. Until the end of the phase, attacks against that unit can re-roll wound rolls of 1.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Hearthband",
+            "id": "9314-d21b-0b65-645a",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Einhyr", "id": "61db-7101-a717-bed9", "hidden": false, "primary": false, "targetId": "e2b6-401e-fc63-853b"}],
+            "constraints": [{"id": "cf9d-e1fa-079f-6bb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Methodical Annihilation",
+                "id": "fb9c-e25c-d489-17e6",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "Friendly Einhyr Hearthguard units can use Decisive Destruction for 1YP.", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "470d-54d0-b8e9-caf8",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4292-cdf7-d6b0-69b2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "712a-d9b5-a32b-cdf2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Fury of the Hearth (1CP)",
+                    "id": "68d3-bb07-d02e-0cd6",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. Select an Einhyr Hearthguard unit. Until it has shot, that unit's ranged weapons have +1S, and Critical: Extra Hit if you spend 1YP.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Superior Craftsmanship (2CP)",
+                    "id": "d89b-3cab-824d-4b9a",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your fight phase. Select one Einhyr Hearthguard unit. Until the end of the phase, that unit's melee attacks have +1D against monster/vehicle units.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Grudge-Keeper Phalanx",
+            "id": "e74e-db9a-5760-702a",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Hearthkyn", "id": "1a3d-b31e-b970-2e36", "hidden": false, "primary": false, "targetId": "52ff-06ba-5272-6de8"}],
+            "constraints": [{"id": "5f7b-a4c9-8b8f-2740", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Hard Grudge",
+                "id": "99a6-1615-f539-530b",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When a friendly Hearthkyn Warriors unit targets an enemy unit on an objective, its attacks have +1S.",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "c118-a549-03ad-1835",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "0b57-119a-447d-ed41", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c0b2-6344-6987-950f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Grudge Deliverance (1CP)",
+                    "id": "13f9-170a-a7b9-9ba4",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your movement phase. When a friendly Hearthkyn Warrior unit is selected to make an advance move, they gain either of the following benefits, or both if you spend 1YP:\n- That unit can advance and charge until the end of the turn\nor\n- That unit's ranged weapons have Assault.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rapid Fire Kin Hardware (1CP)",
+                    "id": "e291-91b7-8b10-ab99",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Until the end of the phase, Ion Blasters equipped by friendly Hearthkyn Warrior units have +1A, and Autoch-pattern Bolters equipped by friendly Hearthkyn Warrior units have +2A.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Brandfast Oathband",
+            "id": "b008-5874-8957-3ac3",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "c855-2109-888c-6867", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Mobile Sensor Relays",
+                "id": "7b68-4227-db8c-ebf2",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "When a friendly unit disembarks from a friendly transport, its ranged attacks have Critical: Extra Hit until the end of the turn.",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "00e0-3c2d-2a58-3646",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "5fb7-200c-cdec-60bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d3c1-dadf-9d22-626f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Trivarg Cyber Telemetry (1CP)",
+                    "id": "42fe-99fe-f199-227c",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. You can spend up to 2YP. For each YP spent, you can select a friendly unit that is wholly within 3\" of a friendly transport that it is eligible to embark in. Each selected unit has Critical: Extra Hit until the end of the phase.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Illuminated Priority (1CP)",
+                    "id": "4543-a249-96db-02a1",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your charge phase. Select an enemy unit within 18\" of a friendly transport. When a friendly unit declares a charge, add 1 to the charge distance if it targets that enemy unit.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Armoured Trailblazers",
+            "id": "0b01-db80-b573-ab55",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "2341-a501-ba64-d78e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "infoLinks": [{"name": "Scouts 5\"", "id": "08e2-0184-e274-fb23", "hidden": false, "targetId": "b4d7-ba95-ed79-bafe", "type": "rule"}],
+            "profiles": [
+              {
+                "name": "Sagitaur Spearhead",
+                "id": "b01d-b16f-bb75-91b7",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "Friendly Sagitaur units have Scouts 5\".", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "7a3f-5315-e3fe-e194",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "aa60-28a8-9e45-49bd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0016-e99e-81e4-65cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Coordinated Crossfire",
+                    "id": "a514-c8b8-39d5-bd40",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your shooting phase. Select up to two friendly Sagitaur units. Then, select an enemy unit. Until they have shot, attacks by your selected Sagitaur units against the selected enemy unit have:\n- Critical: Extra Hit\nor\n- Critical: +1AP.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Outflanking Armour",
+                    "id": "7bd3-fa0f-6c58-0684",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use at the end of your opponent's movement phase, in or after the second battle round. Select up to 2 friendly Sagitaur units in reserves. Those units can make an ingress move.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cthonian Mining Guild",
+            "id": "7ed3-eccc-110a-ee98",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "ad15-2280-664f-c669", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Augmented Prospectors",
+                "id": "186b-177c-82aa-b756",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "You can take up to 5 Cthonian Berserks units, and up to 3 Cthonian Earthshakers units.", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "dc54-08b7-24c1-fe5e",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "2ca9-63df-1c2b-c265", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "bd25-9396-4a1c-6c60", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Augmented Assault",
+                    "id": "995f-7687-c944-8f90",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use in your movement phase, when a friendly Cthonian Berserks unit is selected to make an advance move. That advance move does not prevent that unit from declaring a charge.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unstoppable Force",
+                    "id": "4897-c10a-737a-7dcb",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when a Cthonian Berserks unit is selected to make a pile-in/consolidation move. The maximum distance for that move is 6\", instead of 3\".",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Brokhyr Engineer's Guild",
+            "id": "61b8-cd1b-6244-0993",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "c2cc-20fd-fc50-08e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Exo-Frame Armoury",
+                "id": "c523-fc6b-bb2d-2954",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "You can take up to 4 Brokhyr Thunderkyn units.", "typeId": "9853-4bfc-3869-052b"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "133c-eef6-56cf-dd0b",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "5b2a-76ca-831f-b73c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1726-d839-1e45-6a04", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Preventative Purge (1CP)",
+                    "id": "9328-7fd8-b474-d4fa",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when an enemy unit falls back. Select a friendly Brokhyr Thunderkyn unit. That unit can shoot that unit using snap shooting, but can hit on unmodified rolls of 5+, and can critical hit.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unwavering Accuracy (2CP)",
+                    "id": "483f-bd80-3a87-52ec",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when a friendly Brokhyr Thunderkyn unit is selected to shoot. Until it has shot, it can ignore any or all modifiers to:\n- BS\n- Hit rolls\n- Wound rolls\n- AP",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ironkin Shieldwall",
+            "id": "fad5-01cd-89d4-42ab",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "2c5b-1aef-1505-f41b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 0}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 1}],
+            "profiles": [
+              {
+                "name": "Resilient Acquisition",
+                "id": "7d19-c7b0-5bfd-b3ee",
+                "hidden": false,
+                "typeId": "a47b-91ac-c740-4af2",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Friendly Ironkin Steeljacks units have a 5+ Invulnerable Save when they control an objective.",
+                    "typeId": "9853-4bfc-3869-052b"
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stratagems",
+                "id": "24a1-f5a5-ed42-4548",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "8091-fdfa-2159-1f64", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "8b0a-7342-889f-54f1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Delayed Fire Rounds",
+                    "id": "8c34-5817-f379-219d",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when a friendly Ironkin Steeljacks unit has shot. Select one enemy unit hit by that unit's attacks. Until the end of your opponent's turn, if that unit makes a normal, fall back, or advance move, it takes 2D3 mortal wounds.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wall of Steel (1CP)",
+                    "id": "d692-31a3-4192-74d7",
+                    "hidden": false,
+                    "typeId": "c4e6-903b-6ba1-5b2f",
+                    "typeName": "Stratagem",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Use when a friendly Ironkin Steeljacks unit ends a charge move. Select one enemy unit that unit is engaged with. Roll a D6 for each model equipped with a Plasma Sword or Concussion Gauntlet in your unit, or 2D6 if you spend 2YP. For each 4+, that enemy unit takes 1 mortal wound up to a maximum of 6.",
+                        "typeId": "da45-7d87-3fe9-e650"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -1359,7 +2251,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -1402,7 +2294,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "9", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "8", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
@@ -1431,7 +2323,7 @@
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -1465,7 +2357,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                          {"name": "A", "$text": "6", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "A", "$text": "5", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
                           {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
@@ -1705,8 +2597,27 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 40}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [{"name": "Prioritized Efficiency", "id": "c15f-c982-b9e2-7e7e", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "6a7e-1e91-5c2c-d197",
+            "type": "set",
+            "value": 4,
+            "conditions": [
+              {
+                "childId": "7afe-d449-f858-825c",
+                "childName": "Hearthguard Covenant",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Decisive Destruction",
@@ -1735,7 +2646,7 @@
               {"id": "f8e0-29e9-f088-1a3d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "3c52-ab5b-7212-9cf2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "costs": [{"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 40}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
             "profiles": [
               {
                 "name": "Hesyr",
@@ -1748,7 +2659,7 @@
                   {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "3+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
-                  {"name": "W", "$text": "2", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "W", "$text": "3", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "32mm", "typeId": "6cdc-be13-f204-7fb3"}
                 ]
@@ -1889,7 +2800,7 @@
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                           {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                          {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                           {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee, Critical: +1S", "typeId": "3e74-90bb-646b-d2ed"}
@@ -1950,7 +2861,7 @@
                         "typeId": "3e46-13ca-c21d-5332",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
@@ -1977,9 +2888,9 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -1998,8 +2909,8 @@
             "hidden": false,
             "import": true,
             "type": "model",
-            "constraints": [{"id": "9f69-7059-fb66-0a1b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}],
-            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 30}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+            "constraints": [{"id": "9f69-7059-fb66-0a1b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 4}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 35}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
             "profiles": [
               {
                 "name": "Einhyr Hearthguard",
@@ -2012,7 +2923,7 @@
                   {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "3+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
-                  {"name": "W", "$text": "2", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "W", "$text": "3", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "32mm", "typeId": "6cdc-be13-f204-7fb3"}
                 ]
@@ -2139,7 +3050,7 @@
                         "typeId": "3e46-13ca-c21d-5332",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
@@ -2166,9 +3077,9 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -2219,7 +3130,13 @@
                     "hidden": false,
                     "typeId": "a47b-91ac-c740-4af2",
                     "typeName": "Abilities",
-                    "characteristics": [{"name": "Description", "$text": "While this unit has Fortify Takeover, attacks against this unit have -1D.", "typeId": "9853-4bfc-3869-052b"}]
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "(Twice per game, per unit): If this unit has Fortify Takeover, when this unit is targeted by an enemy unit, you can use this ability. Until the end of the turn, attacks against this unit have -1D.",
+                        "typeId": "9853-4bfc-3869-052b"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2312,7 +3229,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 20}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 30}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [{"name": "Prioritized Efficiency", "id": "210b-25ce-4aea-f2f0", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"}],
         "profiles": [
           {
@@ -2342,7 +3259,7 @@
               {"id": "da99-9a9e-de19-1637", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6},
               {"id": "d58b-ad86-6574-4049", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 30}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 25}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
             "profiles": [
               {
                 "name": "Brokhyr Thunderkyn",
@@ -2352,7 +3269,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "2", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -2445,7 +3362,7 @@
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Conversion, Critical: +1 to Wound, Critical: +1AP", "typeId": "e1b8-4d33-0765-902e"}
@@ -2497,7 +3414,7 @@
                           {"name": "Range", "$text": "36\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -2623,7 +3540,7 @@
           {"name": "Transport", "id": "1277-90ba-ab47-fe9b", "hidden": false, "primary": false, "targetId": "c829-a91d-839c-62cd"}
         ],
         "constraints": [{"id": "7ea4-55fe-bb06-006d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 90}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 85}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -2688,7 +3605,7 @@
                   {"name": "T", "$text": "8", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
-                  {"name": "W", "$text": "9", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "W", "$text": "8", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "Hull", "typeId": "6cdc-be13-f204-7fb3"}
                 ]
@@ -2716,9 +3633,9 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
-                      {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -2786,9 +3703,9 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "8", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Assault, Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -2811,7 +3728,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "30\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "1", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "10", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "2", "typeId": "a195-f4fc-a505-801d"},
@@ -2839,7 +3756,7 @@
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: +1AP", "typeId": "e1b8-4d33-0765-902e"}
@@ -3103,7 +4020,7 @@
                       {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                       {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "Assault, Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -3142,7 +4059,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "30\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "10", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "3", "typeId": "a195-f4fc-a505-801d"},
@@ -3200,11 +4117,11 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "8", "typeId": "9673-0ac1-cc35-954e"},
-                          {"name": "AP", "$text": "2", "typeId": "a195-f4fc-a505-801d"},
-                          {"name": "D", "$text": "5", "typeId": "c7e5-e8b6-281a-b8ec"},
+                          {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
+                          {"name": "D", "$text": "4", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Conversion, Critical: +1 to Wound, Critical: +1AP", "typeId": "e1b8-4d33-0765-902e"}
                         ]
                       }
@@ -3241,7 +4158,7 @@
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -3442,7 +4359,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "\n", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -3705,10 +4622,10 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "3+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
-                  {"name": "W", "$text": "5", "typeId": "5ba9-7dbe-f745-cc7a"},
+                  {"name": "W", "$text": "6", "typeId": "5ba9-7dbe-f745-cc7a"},
                   {"name": "LD", "$text": "7+", "typeId": "fd15-de8d-f256-063b"},
                   {"name": "Base", "$text": "40mm", "typeId": "6cdc-be13-f204-7fb3"}
                 ]
@@ -3826,7 +4743,7 @@
                         "typeId": "3e46-13ca-c21d-5332",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
+                          {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
@@ -3853,9 +4770,9 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                          {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                          {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -3943,7 +4860,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                          {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
                           {"name": "S", "$text": "10", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "2", "typeId": "c0ee-5d4a-1b5b-ad39"},
@@ -3969,11 +4886,11 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                          {"name": "A", "$text": "8", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
                           {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
-                          {"name": "AP", "$text": "2", "typeId": "c0ee-5d4a-1b5b-ad39"},
-                          {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                          {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                          {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
                         ]
                       }
@@ -4150,7 +5067,7 @@
               {"id": "3ae6-5a5d-ce70-18db", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6},
               {"id": "61af-c4be-daf1-58aa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
             ],
-            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 30}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+            "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 25}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
             "profiles": [
               {
                 "name": "Ironkin Steeljacks",
@@ -4160,7 +5077,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "3+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "3", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -4180,7 +5097,7 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Plasma Sword and Autoch-pattern Bolt Pistol",
+                    "name": "Melee Weapon and Autoch-pattern Bolt Pistol",
                     "id": "8dd6-8ab8-c9a1-6dfa",
                     "hidden": false,
                     "import": true,
@@ -4228,60 +5145,76 @@
                               {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "2", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "3", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
                             ]
                           }
                         ]
-                      },
+                      }
+                    ],
+                    "selectionEntryGroups": [
                       {
-                        "name": "Plasma Sword",
-                        "id": "4cb4-c045-aef8-7e67",
+                        "name": "Melee Weapon",
+                        "id": "eb17-3f39-fcc1-3efc",
                         "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
+                        "sortIndex": 1,
                         "constraints": [
-                          {
-                            "id": "2ab4-2215-c6df-440a",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          },
-                          {
-                            "id": "69d7-3165-5d3b-55bf",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          }
+                          {"id": "6150-9785-4b72-2005", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "fc3b-c5ca-e2ac-c8fd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
-                        "profiles": [
+                        "selectionEntries": [
                           {
                             "name": "Plasma Sword",
-                            "id": "aa60-fd93-0338-1796",
+                            "id": "1965-82d3-b261-0dbe",
                             "hidden": false,
-                            "typeId": "55d8-2d59-9471-1f12",
-                            "typeName": "Melee Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                              {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
-                              {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                              {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
-                              {"name": "AP", "$text": "2", "typeId": "c0ee-5d4a-1b5b-ad39"},
-                              {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
-                              {"name": "Keywords", "$text": "Melee, Critical: Extra Hit", "typeId": "3e74-90bb-646b-d2ed"}
+                            "import": true,
+                            "type": "upgrade",
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                            "profiles": [
+                              {
+                                "name": "Plasma Sword",
+                                "id": "0a39-fd93-6bf1-91de",
+                                "hidden": false,
+                                "typeId": "55d8-2d59-9471-1f12",
+                                "typeName": "Melee Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                                  {"name": "A", "$text": "6", "typeId": "2fbb-2976-c0fa-e443"},
+                                  {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                                  {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                                  {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                                  {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
+                                  {"name": "Keywords", "$text": "Melee, Critical: Extra Hit", "typeId": "3e74-90bb-646b-d2ed"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Concussion Gauntlet",
+                            "id": "4cb4-c045-aef8-7e67",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                            "profiles": [
+                              {
+                                "name": "Concussion Gauntlet",
+                                "id": "aa60-fd93-0338-1796",
+                                "hidden": false,
+                                "typeId": "55d8-2d59-9471-1f12",
+                                "typeName": "Melee Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
+                                  {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
+                                  {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
+                                  {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
+                                  {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
+                                  {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
+                                  {"name": "Keywords", "$text": "Melee, Critical: +1AP", "typeId": "3e74-90bb-646b-d2ed"}
+                                ]
+                              }
                             ]
                           }
                         ]
@@ -4317,7 +5250,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -4645,9 +5578,9 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                      {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -4836,7 +5769,7 @@
               {"id": "f735-3551-ef11-32d1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
             ],
             "costs": [
-              {"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 75},
+              {"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 70},
               {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
               {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
@@ -4866,9 +5799,9 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
-                      {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
+                      {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -4907,7 +5840,7 @@
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
                           {"name": "S", "$text": "8", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "2", "typeId": "a195-f4fc-a505-801d"},
-                          {"name": "D", "$text": "D6+2", "typeId": "c7e5-e8b6-281a-b8ec"},
+                          {"name": "D", "$text": "D6", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: +1 to Wound", "typeId": "e1b8-4d33-0765-902e"}
                         ]
                       }
@@ -4930,7 +5863,7 @@
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "6", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -5139,7 +6072,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                      {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                       {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                       {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                       {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -5385,7 +6318,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -5477,7 +6410,7 @@
                           {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "4", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Assault", "typeId": "e1b8-4d33-0765-902e"}
@@ -5551,7 +6484,7 @@
                               {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                               {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                               {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                              {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
                               {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                               {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                               {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -6155,7 +7088,7 @@
                           {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -6184,7 +7117,7 @@
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                           {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                          {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                          {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                           {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                           {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -6298,7 +7231,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -6327,7 +7260,7 @@
                               {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                               {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                               {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                              {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
                               {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                               {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                               {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -6363,7 +7296,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "2D3+3", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Heavy, Critical: Extra Hit", "typeId": "e1b8-4d33-0765-902e"}
@@ -6443,7 +7376,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "D3+2", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "Critical: +1AP", "typeId": "e1b8-4d33-0765-902e"}
@@ -6502,7 +7435,7 @@
                               {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                               {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                               {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                              {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                              {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                               {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                               {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                               {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -6531,7 +7464,7 @@
                               {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                               {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                               {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                              {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "S", "$text": "4", "typeId": "080f-5a23-dd88-4b93"},
                               {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                               {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                               {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -6824,7 +7757,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
-                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                       {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                       {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                       {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -6860,7 +7793,7 @@
                               {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                               {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                               {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                              {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                              {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
                               {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                               {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
                               {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -6934,7 +7867,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
-                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                       {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                       {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                       {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -6964,7 +7897,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
-                          {"name": "A", "$text": "5", "typeId": "2fbb-2976-c0fa-e443"},
+                          {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                           {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
                           {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
                           {"name": "AP", "$text": "2", "typeId": "c0ee-5d4a-1b5b-ad39"},
@@ -7014,7 +7947,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "6\"", "typeId": "9485-c4d9-5238-25a1"},
-                      {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                      {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                       {"name": "Sv", "$text": "5+", "typeId": "726a-b163-93b6-bfd4"},
                       {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                       {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -7196,7 +8129,7 @@
           {
             "name": "Cthonian Earthshaker",
             "id": "8dc8-8fca-0d27-de94",
-            "defaultAmount": "3",
+            "defaultAmount": "2",
             "hidden": false,
             "import": true,
             "type": "model",
@@ -7214,7 +8147,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "4\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "7", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -7266,7 +8199,7 @@
                       {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                       {"name": "A", "$text": "4", "typeId": "2fbb-2976-c0fa-e443"},
                       {"name": "WS", "$text": "4+", "typeId": "d915-9281-7953-ec59"},
-                      {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
                       {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                       {"name": "D", "$text": "1", "typeId": "ff44-a11f-c061-de40"},
                       {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -7307,7 +8240,7 @@
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "D6+5", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "0", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Heavy, Indirect Fire", "typeId": "e1b8-4d33-0765-902e"}
@@ -7350,7 +8283,7 @@
                           {"name": "Range", "$text": "24\"", "typeId": "dec3-9673-e7b2-d188"},
                           {"name": "A", "$text": "D3+3", "typeId": "ca5b-6247-2769-226d"},
                           {"name": "BS", "$text": "4+", "typeId": "b89d-fa39-33d6-5304"},
-                          {"name": "S", "$text": "8", "typeId": "9673-0ac1-cc35-954e"},
+                          {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                           {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                           {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                           {"name": "Keywords", "$text": "Heavy, Indirect Fire", "typeId": "e1b8-4d33-0765-902e"}
@@ -7421,7 +8354,7 @@
           {"name": "Leader", "id": "bbf9-713e-ef62-5b35", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
         ],
         "constraints": [{"id": "c1d3-1054-8c6e-e9f4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 75}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 70}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [
           {"name": "Prioritized Efficiency", "id": "da2c-01ac-4e76-12e9", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
           {"name": "Psychoactive Cloneskein", "id": "2ed5-0edd-95c7-5bc3", "hidden": false, "targetId": "fe32-6d75-3e93-b73b", "type": "rule"},
@@ -7464,7 +8397,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -7511,7 +8444,7 @@
                       {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                       {"name": "A", "$text": "2", "typeId": "2fbb-2976-c0fa-e443"},
                       {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
-                      {"name": "S", "$text": "7", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "S", "$text": "6", "typeId": "080f-5a23-dd88-4b93"},
                       {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                       {"name": "D", "$text": "2", "typeId": "ff44-a11f-c061-de40"},
                       {"name": "Keywords", "$text": "Melee", "typeId": "3e74-90bb-646b-d2ed"}
@@ -7541,7 +8474,7 @@
                       {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                       {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "5", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "D3", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -7597,7 +8530,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -7877,7 +8810,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "4", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -7911,7 +8844,7 @@
                       {"name": "Range", "$text": "12\"", "typeId": "dec3-9673-e7b2-d188"},
                       {"name": "A", "$text": "3", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "1", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "", "typeId": "e1b8-4d33-0765-902e"}
@@ -7928,7 +8861,7 @@
                       {"name": "Range", "$text": "15\"", "typeId": "dec3-9673-e7b2-d188"},
                       {"name": "A", "$text": "4", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "2", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "Hazardous", "typeId": "e1b8-4d33-0765-902e"}
@@ -7944,7 +8877,7 @@
                       {"name": "Range", "$text": "18\"", "typeId": "dec3-9673-e7b2-d188"},
                       {"name": "A", "$text": "5", "typeId": "ca5b-6247-2769-226d"},
                       {"name": "BS", "$text": "3+", "typeId": "b89d-fa39-33d6-5304"},
-                      {"name": "S", "$text": "7", "typeId": "9673-0ac1-cc35-954e"},
+                      {"name": "S", "$text": "6", "typeId": "9673-0ac1-cc35-954e"},
                       {"name": "AP", "$text": "1", "typeId": "a195-f4fc-a505-801d"},
                       {"name": "D", "$text": "3", "typeId": "c7e5-e8b6-281a-b8ec"},
                       {"name": "Keywords", "$text": "Hazardous", "typeId": "e1b8-4d33-0765-902e"}
@@ -8155,7 +9088,7 @@
           {"name": "Leader", "id": "e388-1be4-709a-7e0f", "hidden": false, "primary": false, "targetId": "26a7-d1c9-3a38-c6be"}
         ],
         "constraints": [{"id": "6f8e-0d02-dcb5-d463", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 80}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
+        "costs": [{"name": "Points", "typeId": "acdc-8926-b4b9-633c", "value": 75}, {"name": "Detachment Points (DP)", "typeId": "e3b7-e73c-d6b7-b429", "value": 0}],
         "infoLinks": [
           {"name": "Prioritized Efficiency", "id": "4fa3-a73c-c97d-90a5", "hidden": false, "targetId": "b36b-8117-6f82-6d7f", "type": "rule"},
           {"name": "Leader", "id": "3581-6830-f922-2b61", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
@@ -8211,7 +9144,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "6", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "5+", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "5", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -8251,7 +9184,7 @@
                       {"name": "Range", "$text": "Melee", "typeId": "793c-4ce6-05e8-1c90"},
                       {"name": "A", "$text": "3", "typeId": "2fbb-2976-c0fa-e443"},
                       {"name": "WS", "$text": "3+", "typeId": "d915-9281-7953-ec59"},
-                      {"name": "S", "$text": "8", "typeId": "080f-5a23-dd88-4b93"},
+                      {"name": "S", "$text": "5", "typeId": "080f-5a23-dd88-4b93"},
                       {"name": "AP", "$text": "1", "typeId": "c0ee-5d4a-1b5b-ad39"},
                       {"name": "D", "$text": "3", "typeId": "ff44-a11f-c061-de40"},
                       {"name": "Keywords", "$text": "Melee, Anti-Monster/Vehicle 3+", "typeId": "3e74-90bb-646b-d2ed"}
@@ -8321,7 +9254,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
@@ -8435,7 +9368,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "5\"", "typeId": "9485-c4d9-5238-25a1"},
-                  {"name": "T", "$text": "5", "typeId": "f6c3-f7bc-f33c-a016"},
+                  {"name": "T", "$text": "4", "typeId": "f6c3-f7bc-f33c-a016"},
                   {"name": "Sv", "$text": "4+", "typeId": "726a-b163-93b6-bfd4"},
                   {"name": "InSv", "$text": "", "typeId": "34f1-1eff-0811-9aed"},
                   {"name": "W", "$text": "1", "typeId": "5ba9-7dbe-f745-cc7a"},
